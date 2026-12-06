@@ -1,11 +1,11 @@
 ![MasterHead](https://devforum-uploads.s3.dualstack.us-east-2.amazonaws.com/uploads/original/4X/0/2/a/02a4b92048705c6530bc0c6a48d2cf9fcb6a74d9.gif)</br>
 <h3 align="center">Hellloooooooooo :)</h3>
 <p align="center">
- I'm an <b>AI Engineer</b> specializing in <b>Cloud Engineer</b>, <b>Generative AI</b> and LLM-powered applications.  
+ I'm an <b>AI Engineer</b> specializing in <b>Cloud Engineer</b>, <b>CyberSecurity</b> and <b>LLM-powered</b> applications.  
 </p>
 
 <p align="center">
-    I am constantly striving to learn new things and improve my skills, and my GitHub profile is one of the ways I do so. I believe that open-source is the future of software development, and I am excited to be a part of this community.
+    I am constantly striving to learn new things and improve my skills, and my GitHub profile is one of the ways I do so.
 </p>
 
 <img width="138" height="138" alt="aws-educate-introduction-to-cloud-101-training-badg" src="https://github.com/user-attachments/assets/98c88927-4185-4331-a583-03c9bb281f18" />
